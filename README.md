@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,dart,flutter,js,ts,nodejs,cpp,c,bash,html,css,mysql,git,docker,linux&theme=dark&perline=10" alt="" />
+  <img src="https://skillicons.dev/icons?i=py,dart,flutter,kotlin,js,ts,nodejs,cpp,c,bash,html,css,mysql,git,docker,linux&theme=dark&perline=10" alt="" />
 </p>
 
 <p align="center">
@@ -37,8 +37,9 @@
   <a href="https://link.dallh2o.com/@lucacraft89"><img src="https://img.shields.io/badge/link.hub-0b1a0f?style=flat-square&logo=linktree&logoColor=00ff6a&labelColor=0b1a0f&color=0b1a0f" alt="link.dallh2o.com/@lucacraft89" /></a>
 </p>
 
-<p align="center"><strong>Mobile</strong><br/><sub>Flutter apps, fully on-device</sub></p>
+<p align="center"><strong>Mobile</strong><br/><sub>Flutter and native Android apps, fully on-device</sub></p>
 <p align="center">
+  <a href="https://github.com/LucaCraft89/mira"><img src="https://img.shields.io/badge/mira-0b1a0f?style=flat-square&logo=github&logoColor=00ff6a&labelColor=0b1a0f&color=0b1a0f" alt="mira" /></a>
   <a href="https://github.com/LucaCraft89/piedemove"><img src="https://img.shields.io/badge/piedemove-0b1a0f?style=flat-square&logo=github&logoColor=00ff6a&labelColor=0b1a0f&color=0b1a0f" alt="piedemove" /></a>
 </p>
 
