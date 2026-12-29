@@ -54,6 +54,7 @@
 
 <p align="center"><strong>Web</strong><br/><sub>Self-hosted and CMS plugins</sub></p>
 <p align="center">
+  <a href="https://github.com/LucaCraft89/mailmux"><img src="https://img.shields.io/badge/mailmux-0b1a0f?style=flat-square&logo=github&logoColor=00ff6a&labelColor=0b1a0f&color=0b1a0f" alt="mailmux" /></a>
   <a href="https://github.com/LucaCraft89/grav-plugin-pizzeria-menu"><img src="https://img.shields.io/badge/grav--plugin--pizzeria--menu-0b1a0f?style=flat-square&logo=github&logoColor=00ff6a&labelColor=0b1a0f&color=0b1a0f" alt="grav-plugin-pizzeria-menu" /></a>
   <a href="https://github.com/LucaCraft89/dallh2o-WiiRoot"><img src="https://img.shields.io/badge/dallh2o--WiiRoot-0b1a0f?style=flat-square&logo=github&logoColor=00ff6a&labelColor=0b1a0f&color=0b1a0f" alt="dallh2o-WiiRoot" /></a>
 </p>
